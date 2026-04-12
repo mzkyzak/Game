@@ -1,0 +1,86 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:background="#F0F2F5">
+	<LinearLayout
+		android:id="@+id/linear24"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingLeft="20dp"
+		android:paddingTop="25dp"
+		android:paddingRight="20dp"
+		android:paddingBottom="25dp"
+		android:background="#4CAF50"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/textview15"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="mzkyzak AI"
+			android:textSize="24sp"
+			android:textStyle="bold"
+			android:textColor="#FFFFFF" />
+		<TextView
+			android:id="@+id/textview16"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="4dp"
+			android:text="by: ©mzkyzak"
+			android:textSize="13sp"
+			android:textColor="#BBDEFB" />
+	</LinearLayout>
+	<ScrollView
+		android:id="@+id/vscroll"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:fillViewport="true">
+		<LinearLayout
+			android:id="@+id/linear25"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="15dp"
+			android:orientation="vertical">
+			<TextView
+				android:id="@+id/textview_chat_history"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="16dp"
+				android:background="#FFFFFF"
+				android:text="Halo! Saya adalah mzkyzak AI. Ketik pertanyaan Anda di bawah ini👨🏻‍💻..."
+				android:textSize="15sp"
+				android:textColor="#333333"
+				android:lineSpacingExtra="5dp" />
+		</LinearLayout>
+	</ScrollView>
+	<LinearLayout
+		android:id="@+id/linear26"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="10dp"
+		android:background="#FFFFFF"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+		<EditText
+			android:id="@+id/edittext_message"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:padding="12dp"
+			android:background="@android:color/transparent"
+			android:textSize="16sp"
+			android:hint="Ketik pesan..."
+			android:layout_weight="1" />
+		<Button
+			android:id="@+id/button_send"
+			android:layout_width="wrap_content"
+			android:layout_height="45dp"
+			android:text="KIRIM"
+			android:textSize="12sp"
+			android:textColor="#FFFFFF"
+			android:backgroundTint="#1E88E5" />
+	</LinearLayout>
+</LinearLayout>
