@@ -72,4 +72,4 @@ Dibuat dengan ❤️ oleh **mzkyzak** *“Membangun masa depan dengan kecerdasan
 
 ---
 
-© 2024 **mzkyzak AI**. All Rights Reserved.
+© 2026 **mzkyzak AI**. All Rights Reserved.
